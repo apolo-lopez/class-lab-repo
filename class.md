@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name:  Apolo Lopez
+- Certification: Introduction To Version Control  
 
 ## Instructions
 Please replace the placeholders with your details:
